@@ -1,0 +1,13 @@
+[project]
+name = "ddos-mitigation"
+version = "1.0.0"
+description = "Replay DDoS detection with rate limits, allowlists, and telemetry."
+requires-python = ">=3.11"
+
+authors = [{ name = "Maak" }]
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
